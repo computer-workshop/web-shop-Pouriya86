@@ -4,72 +4,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
+    <title>BookShop</title>
 </head>
 <body>
 
     <header>
-      <h1>BookShop</h1>
-      <nav>
-        <ul>
-            <li><a href="index.html"><H1>Home</H1></a></li>
-            <li><a href="products.html">Products</a></li>
-            <li><a href="cart.html">Shopping Cart</a></li>
-            <li><a href="orders.html">My Orders</a></li>
-        </ul>
-      </nav>
+        <h1>BookShop</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Shopping Cart</a></li>
+                <li><a href="orders.html">My Orders</a></li>
+            </ul>
+        </nav>
+
+        <a href="cart.html" aria-label="Shopping Cart">
+            🛒 <span>0</span>
+        </a>
     </header>
 
     <main>
-    <section class="hero">
-        <h2>Welcome to BookShop</h2>
 
-        <p>
-            Discover your next favorite book.
-            Explore our collection of books for every reader.
-        </p>
+        
+        <section class="hero">
+            <h2>Welcome to BookShop</h2>
 
-        <a href="products.html">Explore Books</a>
-    </section>
+            <p>
+                Discover your next favorite book.
+                Explore our collection of books for every reader.
+            </p>
 
+            <img src="images/book-1.jpg" alt="مجموعه‌ای از کتاب‌ها">
 
-    <section class="categories">
-        <h2>Browse by Category</h2>
+            <a href="products.html">Explore Books</a>
+        </section>
 
-        <div class="category-list">
-            <div class="category-card">
-                <h3>Fiction Books</h3>
-                <p>Explore stories and adventures.</p>
-                <a href="products.html">View Books</a>
+     
+        <section class="categories">
+            <h2>Browse by Category</h2>
+
+            <div class="category-list">
+
+                <div class="category-card">
+                    <span aria-hidden="true">📚</span>
+                    <h3>Fiction Books</h3>
+                    <p>Explore stories and adventures.</p>
+                    <a href="products.html">View Books</a>
+                </div>
+
+                <div class="category-card">
+                    <span aria-hidden="true">🔬</span>
+                    <h3>Science Books</h3>
+                    <p>Discover science and technology.</p>
+                    <a href="products.html">View Books</a>
+                </div>
+
+                <div class="category-card">
+                    <span aria-hidden="true">🏛️</span>
+                    <h3>History Books</h3>
+                    <p>Learn about the past.</p>
+                    <a href="products.html">View Books</a>
+                </div>
+
             </div>
+        </section>
 
-            <div class="category-card">
-                <h3>Science Books</h3>
-                <p>Discover science and technology.</p>
-                <a href="products.html">View Books</a>
-            </div>
-
-            <div class="category-card">
-                <h3>History Books</h3>
-                <p>Learn about the past.</p>
-                <a href="products.html">View Books</a>
-            </div>
-        </div>
-    </section>
-
-
-
+      
 <section class="special-offers">
     <h2>پیشنهادهای ویژه</h2>
-    <p>کتاب‌های مورد علاقه‌ات را با قیمت مناسب بخر!</p>
+    <p>با کتاب‌های ژول ورن به دنیای ماجراجویی سفر کن!</p>
 
     <div class="offer-list">
 
         <div class="offer-card">
             <span class="discount-badge">۲۰٪ تخفیف</span>
-            <img src="images/book-1.jpg" alt="جلد کتاب گتسبی بزرگ">
-            <h3>گتسبی بزرگ</h3>
-            <p>رمانی کلاسیک از اف. اسکات فیتزجرالد.</p>
+            <img src="images/book-1.jpg" alt="جلد کتاب دور دنیا در هشتاد روز">
+            <h3>دور دنیا در هشتاد روز</h3>
+            <p>ماجرای سفر هیجان‌انگیز فیلیاس فاگ به دور دنیا.</p>
             <p>
                 <del>۲۵۰٬۰۰۰ تومان</del>
                 <strong>۲۰۰٬۰۰۰ تومان</strong>
@@ -79,9 +92,9 @@
 
         <div class="offer-card">
             <span class="discount-badge">۲۵٪ تخفیف</span>
-            <img src="images/book-2.jpg" alt="جلد کتاب ۱۹۸۴">
-            <h3>۱۹۸۴</h3>
-            <p>رمانی مشهور از جورج اورول.</p>
+            <img src="images/book-2.jpg" alt="جلد کتاب بیست هزار فرسنگ زیر دریا">
+            <h3>بیست هزار فرسنگ زیر دریا</h3>
+            <p>سفری شگفت‌انگیز در اعماق اقیانوس با کاپیتان نمو.</p>
             <p>
                 <del>۲۰۰٬۰۰۰ تومان</del>
                 <strong>۱۵۰٬۰۰۰ تومان</strong>
@@ -91,9 +104,9 @@
 
         <div class="offer-card">
             <span class="discount-badge">۱۵٪ تخفیف</span>
-            <img src="images/book-3.jpg" alt="جلد کتاب هابیت">
-            <h3>هابیت</h3>
-            <p>ماجرایی هیجان‌انگیز در دنیای فانتزی.</p>
+            <img src="images/book-3.jpg" alt="جلد کتاب سفر به مرکز زمین">
+            <h3>سفر به مرکز زمین</h3>
+            <p>اکتشافی پرماجرا در اعماق ناشناخته زمین.</p>
             <p>
                 <del>۳۰۰٬۰۰۰ تومان</del>
                 <strong>۲۵۵٬۰۰۰ تومان</strong>
@@ -103,24 +116,123 @@
 
         <div class="offer-card">
             <span class="discount-badge">۳۰٪ تخفیف</span>
-            <img src="images/book-4.jpg" alt="جلد کتاب تاریخچه مختصر زمان">
-            <h3>تاریخچه مختصر زمان</h3>
-            <p>آشنایی با رازهای جهان و کیهان.</p>
+            <img src="images/book-4.jpg" alt="جلد کتاب جزیره اسرارآمیز">
+            <h3>جزیره اسرارآمیز</h3>
+            <p>داستان تلاش و بقا در جزیره‌ای پر از راز.</p>
             <p>
-                <del>۴۰۰٬۰۰۰ تومان</del>
-                <strong>۲۸۰٬۰۰۰ تومان</strong>
-            </p>
+                <del>۴۰۰٬۰۰
+
+        
+        <section class="featured-books">
+           
+<section class="featured-books">
+    <h2>کتاب‌های ویژه ژول ورن</h2>
+    <p>با داستان‌های شگفت‌انگیز ژول ورن، به ماجراجویی‌های فراموش‌نشدنی برو!</p>
+
+    <div class="featured-list">
+
+        <div class="book-card">
+            <a href="product.html">
+                <img src="images/book-5.jpg" alt="جلد کتاب از زمین تا ماه">
+                <h3>از زمین تا ماه</h3>
+            </a>
+            <p>گروهی از ماجراجویان تلاش می‌کنند با ساخت یک پرتابه، سفری بی‌سابقه به ماه انجام دهند.</p>
+            <p><strong>۳۲۰٬۰۰۰ تومان</strong></p>
+            <a href="product.html">مشاهده جزئیات</a>
+        </div>
+
+        <div class="book-card">
+            <a href="product.html">
+                <img src="images/book-6.jpg" alt="جلد کتاب پنج هفته در بالن">
+                <h3>پنج هفته در بالن</h3>
+            </a>
+            <p>دکتر ساموئل فرگوسن و همراهانش با بالن بر فراز آفریقا سفر می‌کنند و با خطرهای ناشناخته روبه‌رو می‌شوند.</p>
+            <p><strong>۲۸۰٬۰۰۰ تومان</strong></p>
+            <a href="product.html">مشاهده جزئیات</a>
+        </div>
+
+        <div class="book-card">
+            <a href="product.html">
+                <img src="images/book-7.jpg" alt="جلد کتاب میشل استروگف">
+                <h3>میشل استروگف</h3>
+            </a>
+            <p>میشل استروگف، پیک ویژه تزار روسیه، مأموریتی دشوار و خطرناک را برای رساندن پیامی حیاتی بر عهده می‌گیرد.</p>
+            <p><strong>۲۴۰٬۰۰۰ تومان</strong></p>
+            <a href="product.html">مشاهده جزئیات</a>
+        </div>
+
+        <div class="book-card">
+            <a href="product.html">
+                <img src="images/book-8.jpg" alt="جلد کتاب فرزندان کاپیتان گرانت">
+                <h3>فرزندان کاپیتان گرانت</h3>
+            </a>
+            <p>مری و رابرت گرانت همراه با گروهی از ماجراجویان، برای یافتن پدر گمشده‌شان سفری پرخطر را آغاز می‌کنند.</p>
+            <p><strong>۳۵۰٬۰۰۰ تومان</strong></p>
             <a href="product.html">مشاهده جزئیات</a>
         </div>
 
     </div>
 </section>
 
+    
+        <section class="store-benefits">
+            <h2>چرا از BookShop خرید کنیم؟</h2>
 
-</main>
+            <div class="benefits-list">
+
+                <div class="benefit-card">
+                    <span aria-hidden="true">🚚</span>
+                    <h3>ارسال سریع</h3>
+                    <p>کتاب‌های خود را در کوتاه‌ترین زمان دریافت کنید.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <span aria-hidden="true">💰</span>
+                    <h3>قیمت مناسب</h3>
+                    <p>کتاب‌های مورد علاقه‌تان را با قیمت مناسب بخرید.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <span aria-hidden="true">📚</span>
+                    <h3>تنوع کتاب‌ها</h3>
+                    <p>از میان دسته‌بندی‌های مختلف، کتاب دلخواهتان را پیدا کنید.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
 
     <footer>
-        <!-- -->
+        <div class="footer-content">
+            <h2>BookShop</h2>
+            <p>فروشگاه آنلاین کتاب؛ جایی برای پیدا کردن کتاب بعدی شما.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>دسترسی سریع</h3>
+            <ul>
+                <li><a href="index.html">صفحه اصلی</a></li>
+                <li><a href="products.html">محصولات</a></li>
+                <li><a href="cart.html">سبد خرید</a></li>
+                <li><a href="orders.html">سفارش‌های من</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-bottom">
+            <p>تمام حقوق این وب‌سایت محفوظ است.</p>
+            <p>نام و نام خانوادگی: پوریا امیری پارسا</p>
+            <p>شماره دانشجویی: 405521063</p>
+
+            <a
+                href="https://github.com/Pouriya86/web-shop-Pouriya86"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                مشاهده پروژه در GitHub
+            </a>
+        </div>
     </footer>
 
 </body>
