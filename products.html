@@ -9,7 +9,6 @@
 </head>
 <body>
 
-    
 <header class="site-header">
     <h1><a href="index.html">BookShop</a></h1>
 
@@ -40,150 +39,197 @@
     </a>
 </header>
 
+<main>
+    <nav aria-label="مسیر صفحه" class="breadcrumb">
+        <a href="index.html">خانه</a>
+        <span aria-hidden="true"> / </span>
+        <span aria-current="page">کتاب‌ها</span>
+    </nav>
 
-    <main>
-        <nav aria-label="مسیر صفحه" class="breadcrumb">
-            <a href="index.html">خانه</a>
-            <span aria-hidden="true"> / </span>
-            <span aria-current="page">کتاب‌ها</span>
-        </nav>
+    <section class="products-page">
+        <h2>همه کتاب‌ها</h2>
+        <p>کتاب مورد علاقه‌ات رو از میان آثار ژول ورن پیدا کن.</p>
 
-        <section class="products-page">
-            <h2>همه کتاب‌ها</h2>
-            <p>کتاب مورد علاقه‌ات رو از میان آثار ژول ورن پیدا کن.</p>
+        <div class="products-toolbar">
+            <label for="product-search">جست‌وجوی کتاب</label>
+            <input
+                type="search"
+                id="product-search"
+                name="search"
+                placeholder="نام کتاب را وارد کنید..."
+            >
 
-            <div class="products-toolbar">
-                <label for="product-search">جست‌وجوی کتاب</label>
-                <input
-                    type="search"
-                    id="product-search"
-                    name="search"
-                    placeholder="نام کتاب را وارد کنید..."
-                >
-
-                <div class="category-filters" aria-label="دسته‌بندی کتاب‌ها">
-                    <button type="button" data-category="all">همه</button>
-                    <button type="button" data-category="fiction">داستانی</button>
-                    <button type="button" data-category="science">علمی</button>
-                    <button type="button" data-category="history">تاریخی</button>
-                </div>
+            <div class="category-filters" aria-label="دسته‌بندی کتاب‌ها">
+                <button type="button" data-category="all">همه</button>
+                <button type="button" data-category="fiction">داستانی</button>
+                <button type="button" data-category="science">علمی</button>
+                <button type="button" data-category="history">تاریخی</button>
             </div>
-
-            <div class="products-grid">
-
-                <article class="product-card" data-id="1" data-category="fiction">
-                    <a href="product.html">
-                        <img src="images/book-1.jpg" alt="جلد کتاب دور دنیا در هشتاد روز">
-                        <h3>دور دنیا در هشتاد روز</h3>
-                    </a>
-                    <p>ماجرای سفر هیجان‌انگیز فیلیاس فاگ به دور دنیا.</p>
-                    <p><strong>۲۰۰٬۰۰۰ تومان</strong></p>
-                    <a href="product.html">مشاهده جزئیات</a>
-                </article>
-
-                <article class="product-card" data-id="2" data-category="science">
-                    <a href="product.html">
-                        <img src="images/book-2.jpg" alt="جلد کتاب بیست هزار فرسنگ زیر دریا">
-                        <h3>بیست هزار فرسنگ زیر دریا</h3>
-                    </a>
-                    <p>سفری شگفت‌انگیز در اعماق اقیانوس با کاپیتان نمو.</p>
-                    <p><strong>۱۵۰٬۰۰۰ تومان</strong></p>
-                    <a href="product.html">مشاهده جزئیات</a>
-                </article>
-
-                <article class="product-card" data-id="3" data-category="science">
-                    <a href="product.html">
-                        <img src="images/book-3.jpg" alt="جلد کتاب سفر به مرکز زمین">
-                        <h3>سفر به مرکز زمین</h3>
-                    </a>
-                    <p>اکتشافی پرماجرا در اعماق ناشناخته زمین.</p>
-                    <p><strong>۲۵۵٬۰۰۰ تومان</strong></p>
-                    <a href="product.html">مشاهده جزئیات</a>
-                </article>
-
-                <article class="product-card" data-id="4" data-category="fiction">
-                    <a href="product.html">
-                        <img src="images/book-4.jpg" alt="جلد کتاب جزیره اسرارآمیز">
-                        <h3>جزیره اسرارآمیز</h3>
-                    </a>
-                    <p>داستان تلاش و بقا در جزیره‌ای پر از راز.</p>
-                    <p><strong>۳۲۰٬۰۰۰ تومان</strong></p>
-                    <a href="product.html">مشاهده جزئیات</a>
-                </article>
-
-                <article class="product-card" data-id="5" data-category="science">
-                    <a href="product.html">
-                        <img src="images/book-5.jpg" alt="جلد کتاب از زمین تا ماه">
-                        <h3>از زمین تا ماه</h3>
-                    </a>
-                    <p>گروهی از ماجراجویان برای سفر به ماه تلاش می‌کنند.</p>
-                    <p><strong>۳۲۰٬۰۰۰ تومان</strong></p>
-                    <a href="product.html">مشاهده جزئیات</a>
-                </article>
-
-                <article class="product-card" data-id="6" data-category="fiction">
-                    <a href="product.html">
-                        <img src="images/book-6.jpg" alt="جلد کتاب پنج هفته در بالن">
-                        <h3>پنج هفته در بالن</h3>
-                    </a>
-                    <p>سفری پرخطر با بالن بر فراز آفریقا.</p>
-                    <p><strong>۲۸۰٬۰۰۰ تومان</strong></p>
-                    <a href="product.html">مشاهده جزئیات</a>
-                </article>
-
-                <article class="product-card" data-id="7" data-category="history">
-                    <a href="product.html">
-                        <img src="images/book-7.jpg" alt="جلد کتاب میشل استروگف">
-                        <h3>میشل استروگف</h3>
-                    </a>
-                    <p>مأموریتی دشوار برای رساندن پیامی حیاتی در روسیه.</p>
-                    <p><strong>۲۴۰٬۰۰۰ تومان</strong></p>
-                    <a href="product.html">مشاهده جزئیات</a>
-                </article>
-
-                <article class="product-card" data-id="8" data-category="fiction">
-                    <a href="product.html">
-                        <img src="images/book-8.jpg" alt="جلد کتاب فرزندان کاپیتان گرانت">
-                        <h3>فرزندان کاپیتان گرانت</h3>
-                    </a>
-                    <p>سفری پرماجرا برای یافتن پدر گمشده.</p>
-                    <p><strong>۳۵۰٬۰۰۰ تومان</strong></p>
-                    <a href="product.html">مشاهده جزئیات</a>
-                </article>
-
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="footer-content">
-            <h2>BookShop</h2>
-            <p>فروشگاه آنلاین کتاب؛ جایی برای پیدا کردن کتاب بعدی شما.</p>
         </div>
 
-        <div class="footer-links">
-            <h3>دسترسی سریع</h3>
-            <ul>
-                <li><a href="index.html">صفحه اصلی</a></li>
-                <li><a href="products.html">محصولات</a></li>
-                <li><a href="cart.html">سبد خرید</a></li>
-                <li><a href="orders.html">سفارش‌های من</a></li>
-            </ul>
-        </div>
+        <div class="products-grid">
 
-        <div class="footer-bottom">
-            <p>تمام حقوق این وب‌سایت محفوظ است.</p>
-            <a
-                href="https://github.com/Pouriya86/web-shop-Pouriya86"
-                target="_blank"
-                rel="noopener noreferrer"
-            >مشاهده پروژه در GitHub</a>
-        </div>
-    </footer>
+            <!-- کتاب ۱ -->
+            <article class="product-card"
+                     data-id="1"
+                     data-category="fiction"
+                     data-name="دور دنیا در هشتاد روز"
+                     data-price="200000">
+                <a href="product.html?id=1">
+                    <img src="images/book-1.jpg" alt="جلد کتاب دور دنیا در هشتاد روز">
+                    <h3>دور دنیا در هشتاد روز</h3>
+                </a>
+                <p>ماجرای سفر هیجان‌انگیز فیلیاس فاگ به دور دنیا.</p>
+                <p><strong>۲۰۰٬۰۰۰ تومان</strong></p>
+                <a href="product.html?id=1">مشاهده جزئیات</a>
+                <button type="button" class="add-to-cart">افزودن به سبد خرید</button>
+            </article>
 
-    <script src="js/menu.js"></script>
-    
-    <script src="js/storage.js"></script>
-    
+            <!-- کتاب ۲ -->
+            <article class="product-card"
+                     data-id="2"
+                     data-category="science"
+                     data-name="بیست هزار فرسنگ زیر دریا"
+                     data-price="150000">
+                <a href="product.html?id=2">
+                    <img src="images/book-2.jpg" alt="جلد کتاب بیست هزار فرسنگ زیر دریا">
+                    <h3>بیست هزار فرسنگ زیر دریا</h3>
+                </a>
+                <p>سفری شگفت‌انگیز در اعماق اقیانوس با کاپیتان نمو.</p>
+                <p><strong>۱۵۰٬۰۰۰ تومان</strong></p>
+                <a href="product.html?id=2">مشاهده جزئیات</a>
+                <button type="button" class="add-to-cart">افزودن به سبد خرید</button>
+            </article>
+
+            <!-- کتاب ۳ -->
+            <article class="product-card"
+                     data-id="3"
+                     data-category="science"
+                     data-name="سفر به مرکز زمین"
+                     data-price="255000">
+                <a href="product.html?id=3">
+                    <img src="images/book-3.jpg" alt="جلد کتاب سفر به مرکز زمین">
+                    <h3>سفر به مرکز زمین</h3>
+                </a>
+                <p>اکتشافی پرماجرا در اعماق ناشناخته زمین.</p>
+                <p><strong>۲۵۵٬۰۰۰ تومان</strong></p>
+                <a href="product.html?id=3">مشاهده جزئیات</a>
+                <button type="button" class="add-to-cart">افزودن به سبد خرید</button>
+            </article>
+
+            <!-- کتاب ۴ -->
+            <article class="product-card"
+                     data-id="4"
+                     data-category="fiction"
+                     data-name="جزیره اسرارآمیز"
+                     data-price="320000">
+                <a href="product.html?id=4">
+                    <img src="images/book-4.jpg" alt="جلد کتاب جزیره اسرارآمیز">
+                    <h3>جزیره اسرارآمیز</h3>
+                </a>
+                <p>داستان تلاش و بقا در جزیره‌ای پر از راز.</p>
+                <p><strong>۳۲۰٬۰۰۰ تومان</strong></p>
+                <a href="product.html?id=4">مشاهده جزئیات</a>
+                <button type="button" class="add-to-cart">افزودن به سبد خرید</button>
+            </article>
+
+            <!-- کتاب ۵ -->
+            <article class="product-card"
+                     data-id="5"
+                     data-category="science"
+                     data-name="از زمین تا ماه"
+                     data-price="320000">
+                <a href="product.html?id=5">
+                    <img src="images/book-5.jpg" alt="جلد کتاب از زمین تا ماه">
+                    <h3>از زمین تا ماه</h3>
+                </a>
+                <p>گروهی از ماجراجویان برای سفر به ماه تلاش می‌کنند.</p>
+                <p><strong>۳۲۰٬۰۰۰ تومان</strong></p>
+                <a href="product.html?id=5">مشاهده جزئیات</a>
+                <button type="button" class="add-to-cart">افزودن به سبد خرید</button>
+            </article>
+
+            <!-- کتاب ۶ -->
+            <article class="product-card"
+                     data-id="6"
+                     data-category="fiction"
+                     data-name="پنج هفته در بالن"
+                     data-price="280000">
+                <a href="product.html?id=6">
+                    <img src="images/book-6.jpg" alt="جلد کتاب پنج هفته در بالن">
+                    <h3>پنج هفته در بالن</h3>
+                </a>
+                <p>سفری پرخطر با بالن بر فراز آفریقا.</p>
+                <p><strong>۲۸۰٬۰۰۰ تومان</strong></p>
+                <a href="product.html?id=6">مشاهده جزئیات</a>
+                <button type="button" class="add-to-cart">افزودن به سبد خرید</button>
+            </article>
+
+            <!-- کتاب ۷ -->
+            <article class="product-card"
+                     data-id="7"
+                     data-category="history"
+                     data-name="میشل استروگف"
+                     data-price="240000">
+                <a href="product.html?id=7">
+                    <img src="images/book-7.jpg" alt="جلد کتاب میشل استروگف">
+                    <h3>میشل استروگف</h3>
+                </a>
+                <p>مأموریتی دشوار برای رساندن پیامی حیاتی در روسیه.</p>
+                <p><strong>۲۴۰٬۰۰۰ تومان</strong></p>
+                <a href="product.html?id=7">مشاهده جزئیات</a>
+                <button type="button" class="add-to-cart">افزودن به سبد خرید</button>
+            </article>
+
+            <!-- کتاب ۸ -->
+            <article class="product-card"
+                     data-id="8"
+                     data-category="fiction"
+                     data-name="فرزندان کاپیتان گرانت"
+                     data-price="350000">
+                <a href="product.html?id=8">
+                    <img src="images/book-8.jpg" alt="جلد کتاب فرزندان کاپیتان گرانت">
+                    <h3>فرزندان کاپیتان گرانت</h3>
+                </a>
+                <p>سفری پرماجرا برای یافتن پدر گمشده.</p>
+                <p><strong>۳۵۰٬۰۰۰ تومان</strong></p>
+                <a href="product.html?id=8">مشاهده جزئیات</a>
+                <button type="button" class="add-to-cart">افزودن به سبد خرید</button>
+            </article>
+
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <h2>BookShop</h2>
+        <p>فروشگاه آنلاین کتاب؛ جایی برای پیدا کردن کتاب بعدی شما.</p>
+    </div>
+
+    <div class="footer-links">
+        <h3>دسترسی سریع</h3>
+        <ul>
+            <li><a href="index.html">صفحه اصلی</a></li>
+            <li><a href="products.html">محصولات</a></li>
+            <li><a href="cart.html">سبد خرید</a></li>
+            <li><a href="orders.html">سفارش‌های من</a></li>
+        </ul>
+    </div>
+
+    <div class="footer-bottom">
+        <p>تمام حقوق این وب‌سایت محفوظ است.</p>
+        <a href="https://github.com/Pouriya86/web-shop-Pouriya86"
+           target="_blank"
+           rel="noopener noreferrer">
+            مشاهده پروژه در GitHub
+        </a>
+    </div>
+</footer>
+
+<script src="js/storage.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/products.js"></script>
+
 </body>
 </html>
