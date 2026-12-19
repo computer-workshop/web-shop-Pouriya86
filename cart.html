@@ -9,7 +9,6 @@
 </head>
 <body>
 
-   
 <header class="site-header">
     <h1><a href="index.html">BookShop</a></h1>
 
@@ -40,165 +39,125 @@
     </a>
 </header>
 
+<main>
+    <section class="cart-page">
+        <h2>سبد خرید شما</h2>
+        <p>کتاب‌های انتخاب‌شده را پیش از ثبت سفارش بررسی کنید.</p>
 
-    <main>
-        <section class="cart-page">
-            <h2>سبد خرید شما</h2>
-            <p>کتاب‌های انتخاب‌شده را پیش از ثبت سفارش بررسی کنید.</p>
+        <div id="cart-empty" hidden>
+            <p>سبد خرید شما خالی است.</p>
+            <a href="products.html">مشاهده کتاب‌ها</a>
+        </div>
 
-            <div id="cart-items">
-                <article class="cart-item">
-                    <img src="images/book-1.jpg"
-                         alt="جلد کتاب دور دنیا در هشتاد روز">
+        <div id="cart-items"></div>
 
-                    <div class="cart-item-info">
-                        <h3>دور دنیا در هشتاد روز</h3>
-                        <p>قیمت واحد: ۲۰۰٬۰۰۰ تومان</p>
-
-                        <label for="quantity-1">تعداد:</label>
-                        <input id="quantity-1"
-                               name="quantity-1"
-                               type="number"
-                               min="1"
-                               value="1">
-                    </div>
-
-                    <p class="cart-item-price">
-                        <strong>۲۰۰٬۰۰۰ تومان</strong>
-                    </p>
-
-                    <button type="button" disabled>
-                        حذف محصول
-                    </button>
-                </article>
-
-                <article class="cart-item">
-                    <img src="images/book-2.jpg"
-                         alt="جلد کتاب بیست هزار فرسنگ زیر دریا">
-
-                    <div class="cart-item-info">
-                        <h3>بیست هزار فرسنگ زیر دریا</h3>
-                        <p>قیمت واحد: ۱۵۰٬۰۰۰ تومان</p>
-
-                        <label for="quantity-2">تعداد:</label>
-                        <input id="quantity-2"
-                               name="quantity-2"
-                               type="number"
-                               min="1"
-                               value="1">
-                    </div>
-
-                    <p class="cart-item-price">
-                        <strong>۱۵۰٬۰۰۰ تومان</strong>
-                    </p>
-
-                    <button type="button" disabled>
-                        حذف محصول
-                    </button>
-                </article>
-            </div>
-
-            <section class="cart-summary">
-                <h3>خلاصه سفارش</h3>
-
-                <p>
-                    تعداد کتاب‌ها:
-                    <strong>۲</strong>
-                </p>
-
-                <p id="cart-total">
-                    مبلغ کل:
-                    <strong>۳۵۰٬۰۰۰ تومان</strong>
-                </p>
-
-                <a class="add-to-cart-button" href="#checkout">
-                    ادامه و ثبت اطلاعات سفارش
-                </a>
-            </section>
-
-            <section id="checkout" class="checkout-section">
-                <h2>اطلاعات سفارش</h2>
-
-                <form action="success.html" method="get">
-                    <div>
-                        <label for="customer-name">نام و نام خانوادگی</label>
-                        <input type="text"
-                               id="customer-name"
-                               name="customer-name"
-                               autocomplete="name"
-                               required>
-                    </div>
-
-                    <div>
-                        <label for="customer-phone">شماره تماس</label>
-                        <input type="tel"
-                               id="customer-phone"
-                               name="customer-phone"
-                               autocomplete="tel"
-                               required>
-                    </div>
-
-                    <div>
-                        <label for="customer-address">نشانی تحویل سفارش</label>
-                        <textarea id="customer-address"
-                                  name="customer-address"
-                                  rows="4"
-                                  autocomplete="street-address"
-                                  required></textarea>
-                    </div>
-
-                    <div>
-                        <label for="payment-method">روش پرداخت</label>
-                        <select id="payment-method"
-                                name="payment-method"
-                                required>
-                            <option value="">انتخاب کنید</option>
-                            <option value="online">پرداخت آنلاین (نمایشی)</option>
-                            <option value="cash">پرداخت هنگام تحویل (نمایشی)</option>
-                        </select>
-                    </div>
-
-                    <button type="submit" class="add-to-cart-button">
-                        ثبت سفارش
-                    </button>
-                </form>
-            </section>
+        <section id="cart-summary" class="cart-summary" hidden>
+            <h3>خلاصه سفارش</h3>
 
             <p>
-                <a href="products.html">بازگشت به فهرست کتاب‌ها</a>
+                تعداد کتاب‌ها:
+                <strong id="cart-total-quantity">۰</strong>
             </p>
+
+            <p>
+                مبلغ کل:
+                <strong id="cart-total">۰ تومان</strong>
+            </p>
+
+            <a class="add-to-cart-button" href="#checkout">
+                ادامه و ثبت اطلاعات سفارش
+            </a>
         </section>
-    </main>
 
-    <footer>
-        <div class="footer-content">
-            <h2>BookShop</h2>
-            <p>فروشگاه آنلاین کتاب؛ جایی برای پیدا کردن کتاب بعدی شما.</p>
-        </div>
+        <section id="checkout" class="checkout-section" hidden>
+            <h2>اطلاعات سفارش</h2>
 
-        <div class="footer-links">
-            <h3>دسترسی سریع</h3>
-            <ul>
-                <li><a href="index.html">صفحه اصلی</a></li>
-                <li><a href="products.html">محصولات</a></li>
-                <li><a href="cart.html">سبد خرید</a></li>
-                <li><a href="orders.html">سفارش‌های من</a></li>
-            </ul>
-        </div>
+            <form action="success.html" method="get">
+                <div>
+                    <label for="customer-name">نام و نام خانوادگی</label>
+                    <input
+                        type="text"
+                        id="customer-name"
+                        name="customer-name"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
 
-        <div class="footer-bottom">
-            <p>تمام حقوق این وب‌سایت محفوظ است.</p>
-            <p>نام و نام خانوادگی: پوریا امیری پارسا</p>
-            <p>شماره دانشجویی: 405521063</p>
-            <a href="https://github.com/Pouriya86/web-shop-Pouriya86"
-               target="_blank"
-               rel="noopener noreferrer">مشاهده پروژه در GitHub</a>
-        </div>
-    </footer>
+                <div>
+                    <label for="customer-phone">شماره تماس</label>
+                    <input
+                        type="tel"
+                        id="customer-phone"
+                        name="customer-phone"
+                        autocomplete="tel"
+                        required
+                    >
+                </div>
 
-    <script src="js/menu.js"></script>
+                <div>
+                    <label for="customer-address">نشانی تحویل سفارش</label>
+                    <textarea
+                        id="customer-address"
+                        name="customer-address"
+                        rows="4"
+                        autocomplete="street-address"
+                        required
+                    ></textarea>
+                </div>
 
-    <script src="js/storage.js"></script>
-    
+                <div>
+                    <label for="payment-method">روش پرداخت</label>
+                    <select id="payment-method" name="payment-method" required>
+                        <option value="">انتخاب کنید</option>
+                        <option value="online">پرداخت آنلاین (نمایشی)</option>
+                        <option value="cash">پرداخت هنگام تحویل (نمایشی)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="add-to-cart-button">
+                    ثبت سفارش
+                </button>
+            </form>
+        </section>
+
+        <p>
+            <a href="products.html">بازگشت به فهرست کتاب‌ها</a>
+        </p>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <h2>BookShop</h2>
+        <p>فروشگاه آنلاین کتاب؛ جایی برای پیدا کردن کتاب بعدی شما.</p>
+    </div>
+
+    <div class="footer-links">
+        <h3>دسترسی سریع</h3>
+        <ul>
+            <li><a href="index.html">صفحه اصلی</a></li>
+            <li><a href="products.html">محصولات</a></li>
+            <li><a href="cart.html">سبد خرید</a></li>
+            <li><a href="orders.html">سفارش‌های من</a></li>
+        </ul>
+    </div>
+
+    <div class="footer-bottom">
+        <p>تمام حقوق این وب‌سایت محفوظ است.</p>
+        <p>نام و نام خانوادگی: پوریا امیری پارسا</p>
+        <p>شماره دانشجویی: 405521063</p>
+        <a
+            href="https://github.com/Pouriya86/web-shop-Pouriya86"
+            target="_blank"
+            rel="noopener noreferrer"
+        >مشاهده پروژه در GitHub</a>
+    </div>
+</footer>
+
+<script src="js/storage.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/cart.js"></script>
+
 </body>
 </html>
