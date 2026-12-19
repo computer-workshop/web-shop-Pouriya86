@@ -9,22 +9,37 @@
 </head>
 <body>
 
-    <header>
-        <h1><a href="index.html">BookShop</a></h1>
+   
+<header class="site-header">
+    <h1><a href="index.html">BookShop</a></h1>
 
-        <nav>
-            <ul>
-                <li><a href="index.html">خانه</a></li>
-                <li><a href="products.html">کتاب‌ها</a></li>
-                <li><a href="cart.html">سبد خرید</a></li>
-                <li><a href="orders.html" aria-current="page">سفارش‌های من</a></li>
-            </ul>
-        </nav>
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="باز کردن منو"
+        aria-expanded="false"
+        aria-controls="main-nav"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
-        <a href="cart.html" aria-label="سبد خرید">
-            🛒 <span id="cart-count">۰</span>
-        </a>
-    </header>
+    <nav id="main-nav" class="main-nav">
+        <ul>
+            <li><a href="index.html">خانه</a></li>
+            <li><a href="products.html">کتاب‌ها</a></li>
+            <li><a href="cart.html">سبد خرید</a></li>
+            <li><a href="orders.html" aria-current="page">سفارش‌های من</a></li>
+        </ul>
+    </nav>
+
+    <a href="cart.html" class="header-cart" aria-label="سبد خرید">
+        🛒 <span id="cart-count">۰</span>
+    </a>
+</header>
+
 
     <main>
         <section class="orders-page">
@@ -100,6 +115,8 @@
                rel="noopener noreferrer">مشاهده پروژه در GitHub</a>
         </div>
     </footer>
+
+    <script src="js/menu.js"></script>
 
 </body>
 </html>
