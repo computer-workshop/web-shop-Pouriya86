@@ -9,7 +9,6 @@
 </head>
 <body>
 
-   
 <header class="site-header">
     <h1><a href="index.html">BookShop</a></h1>
 
@@ -36,89 +35,105 @@
     </nav>
 
     <a href="cart.html" class="header-cart" aria-label="سبد خرید">
-        🛒 <span id="cart-count">۰</span>
+        🛒 <span id="cart-count">0</span>
     </a>
 </header>
 
+<main>
+    <section class="orders-page">
+        <h2>سفارش‌های من</h2>
 
-    <main>
-        <section class="orders-page">
-            <h2>سفارش‌های من</h2>
+        <p>
+            در این بخش می‌توانید وضعیت سفارش‌های خود را مشاهده کنید.
+        </p>
 
-            <p>
-                در این بخش می‌توانید وضعیت سفارش‌های خود را مشاهده کنید.
-            </p>
+        <div id="orders-list">
+            <article class="order-card">
+                <div class="order-card-header">
+                    <h3>سفارش شماره ۱۰۰۱</h3>
+                    <span class="order-status">در انتظار تأیید</span>
+                </div>
 
-            <div id="orders-list">
-                <article class="order-card">
-                    <div class="order-card-header">
-                        <h3>سفارش شماره ۱۰۰۱</h3>
-                        <span class="order-status">در انتظار تأیید</span>
-                    </div>
+                <p>
+                    <strong>تاریخ سفارش:</strong>
+                    ۱۴۰۵/۰۹/۲۸
+                </p>
 
-                    <p>
-                        <strong>تاریخ سفارش:</strong>
-                        ۱۴۰۵/۰۹/۲۸
-                    </p>
+                <p>
+                    <strong>محصولات:</strong>
+                    دور دنیا در هشتاد روز، بیست هزار فرسنگ زیر دریا
+                </p>
 
-                    <p>
-                        <strong>محصولات:</strong>
-                        دور دنیا در هشتاد روز، بیست هزار فرسنگ زیر دریا
-                    </p>
+                <p>
+                    <strong>تعداد کتاب‌ها:</strong>
+                    ۲
+                </p>
 
-                    <p>
-                        <strong>تعداد کتاب‌ها:</strong>
-                        ۲
-                    </p>
+                <p>
+                    <strong>مبلغ کل:</strong>
+                    ۳۵۰٬۰۰۰ تومان
+                </p>
 
-                    <p>
-                        <strong>مبلغ کل:</strong>
-                        ۳۵۰٬۰۰۰ تومان
-                    </p>
+                <p><strong>مشاهده جزئیات کتاب‌ها:</strong></p>
 
-                    <a href="product.html">مشاهده جزئیات کتاب‌ها</a>
-                </article>
-            </div>
-
-            <div class="orders-actions">
-                <a href="products.html" class="add-to-cart-button">
-                    خرید کتاب‌های بیشتر
-                </a>
-
-                <a href="cart.html">مشاهده سبد خرید</a>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="footer-content">
-            <h2>BookShop</h2>
-            <p>فروشگاه آنلاین کتاب؛ جایی برای پیدا کردن کتاب بعدی شما.</p>
+                <ul>
+                    <li>
+                        <a href="product.html?id=1">
+                            دور دنیا در هشتاد روز
+                        </a>
+                    </li>
+                    <li>
+                        <a href="product.html?id=2">
+                            بیست هزار فرسنگ زیر دریا
+                        </a>
+                    </li>
+                </ul>
+            </article>
         </div>
 
-        <div class="footer-links">
-            <h3>دسترسی سریع</h3>
-            <ul>
-                <li><a href="index.html">صفحه اصلی</a></li>
-                <li><a href="products.html">محصولات</a></li>
-                <li><a href="cart.html">سبد خرید</a></li>
-                <li><a href="orders.html">سفارش‌های من</a></li>
-            </ul>
+        <div class="orders-actions">
+            <a href="products.html" class="add-to-cart-button">
+                خرید کتاب‌های بیشتر
+            </a>
+
+            <a href="cart.html">مشاهده سبد خرید</a>
         </div>
+    </section>
+</main>
 
-        <div class="footer-bottom">
-            <p>تمام حقوق این وب‌سایت محفوظ است.</p>
-            <p>نام و نام خانوادگی: پوریا امیری پارسا</p>
-            <p>شماره دانشجویی: 405521063</p>
-            <a href="https://github.com/Pouriya86/web-shop-Pouriya86"
-               target="_blank"
-               rel="noopener noreferrer">مشاهده پروژه در GitHub</a>
-        </div>
-    </footer>
+<footer>
+    <div class="footer-content">
+        <h2>BookShop</h2>
+        <p>فروشگاه آنلاین کتاب؛ جایی برای پیدا کردن کتاب بعدی شما.</p>
+    </div>
 
-    <script src="js/menu.js"></script>
+    <div class="footer-links">
+        <h3>دسترسی سریع</h3>
+        <ul>
+            <li><a href="index.html">صفحه اصلی</a></li>
+            <li><a href="products.html">محصولات</a></li>
+            <li><a href="cart.html">سبد خرید</a></li>
+            <li><a href="orders.html">سفارش‌های من</a></li>
+        </ul>
+    </div>
 
-    <script src="js/storage.js"></script>
+    <div class="footer-bottom">
+        <p>تمام حقوق این وب‌سایت محفوظ است.</p>
+        <p>نام و نام خانوادگی: پوریا امیری پارسا</p>
+        <p>شماره دانشجویی: 405521063</p>
+
+        <a
+            href="https://github.com/Pouriya86/web-shop-Pouriya86"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            مشاهده پروژه در GitHub
+        </a>
+    </div>
+</footer>
+
+<script src="js/storage.js"></script>
+<script src="js/menu.js"></script>
 
 </body>
 </html>

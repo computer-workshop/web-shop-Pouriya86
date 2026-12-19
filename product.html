@@ -9,7 +9,6 @@
 </head>
 <body>
 
-    
 <header class="site-header">
     <h1><a href="index.html">BookShop</a></h1>
 
@@ -40,56 +39,57 @@
     </a>
 </header>
 
+<main>
+    <nav class="breadcrumb" aria-label="مسیر صفحه">
+        <a href="index.html">خانه</a>
+        <span aria-hidden="true"> / </span>
+        <a href="products.html">کتاب‌ها</a>
+        <span aria-hidden="true"> / </span>
+        <span id="breadcrumb-title" aria-current="page">جزئیات کتاب</span>
+    </nav>
 
-    <main>
-        <nav class="breadcrumb" aria-label="مسیر صفحه">
-            <a href="index.html">خانه</a>
-            <span aria-hidden="true"> / </span>
-            <a href="products.html">کتاب‌ها</a>
-            <span aria-hidden="true"> / </span>
-            <span aria-current="page">دور دنیا در هشتاد روز</span>
-        </nav>
+    <p id="product-error" hidden>
+        کتاب موردنظر پیدا نشد.
+        <a href="products.html">بازگشت به فهرست کتاب‌ها</a>
+    </p>
 
+    <div id="product-content">
         <section class="product-details">
-
             <div class="product-details-image">
-                <img
-                    src="images/book-1.jpg"
-                    alt="جلد کتاب دور دنیا در هشتاد روز نوشته ژول ورن"
-                >
+                <img id="detail-image" src="images/book-1.jpg" alt="">
             </div>
 
             <div class="product-details-info">
-                <h2>دور دنیا در هشتاد روز</h2>
+                <h2 id="detail-title"></h2>
 
-                <p class="product-author">نویسنده: ژول ورن</p>
+                <p class="product-author" id="detail-author"></p>
 
-                <p class="product-description">
-                    فیلیاس فاگ، مردی منظم و دقیق، شرط می‌بندد که می‌تواند
-                    در هشتاد روز به دور دنیا سفر کند. او به همراه خدمتکارش
-                    پاسپارتو سفری پرماجرا را آغاز می‌کند و در طول مسیر با
-                    موانع و اتفاقات پیش‌بینی‌نشده‌ای روبه‌رو می‌شود.
-                </p>
+                <p class="product-description" id="detail-description"></p>
 
                 <div class="product-purchase">
-                    <p>
+                    <p id="old-price-row" hidden>
                         قیمت قبلی:
-                        <del>۲۵۰٬۰۰۰ تومان</del>
+                        <del id="detail-old-price"></del>
                     </p>
 
                     <p class="product-price">
                         قیمت فعلی:
-                        <strong>۲۰۰٬۰۰۰ تومان</strong>
+                        <strong id="detail-price"></strong>
                     </p>
 
                     <p>وضعیت موجودی: موجود</p>
 
-                    <a href="cart.html" class="add-to-cart-button">
+                    <button
+                        type="button"
+                        id="add-product-to-cart"
+                        class="add-to-cart-button"
+                    >
                         افزودن به سبد خرید
-                    </a>
+                    </button>
+
+                    <p id="add-cart-message" role="status" aria-live="polite"></p>
                 </div>
             </div>
-
         </section>
 
         <section class="product-specifications">
@@ -99,15 +99,15 @@
                 <tbody>
                     <tr>
                         <th scope="row">نام کتاب</th>
-                        <td>دور دنیا در هشتاد روز</td>
+                        <td id="spec-title"></td>
                     </tr>
                     <tr>
                         <th scope="row">نویسنده</th>
-                        <td>ژول ورن</td>
+                        <td id="spec-author"></td>
                     </tr>
                     <tr>
                         <th scope="row">دسته‌بندی</th>
-                        <td>داستانی و ماجراجویی</td>
+                        <td id="spec-category"></td>
                     </tr>
                     <tr>
                         <th scope="row">زبان</th>
@@ -123,69 +123,40 @@
 
         <section class="related-products">
             <h2>کتاب‌های مشابه</h2>
-
-            <div class="related-products-list">
-
-                <article class="related-product-card">
-                    <a href="product.html">
-                        <img src="images/book-2.jpg"
-                             alt="جلد کتاب بیست هزار فرسنگ زیر دریا">
-                        <h3>بیست هزار فرسنگ زیر دریا</h3>
-                    </a>
-                    <p>۱۵۰٬۰۰۰ تومان</p>
-                </article>
-
-                <article class="related-product-card">
-                    <a href="product.html">
-                        <img src="images/book-3.jpg"
-                             alt="جلد کتاب سفر به مرکز زمین">
-                        <h3>سفر به مرکز زمین</h3>
-                    </a>
-                    <p>۲۵۵٬۰۰۰ تومان</p>
-                </article>
-
-                <article class="related-product-card">
-                    <a href="product.html">
-                        <img src="images/book-4.jpg"
-                             alt="جلد کتاب جزیره اسرارآمیز">
-                        <h3>جزیره اسرارآمیز</h3>
-                    </a>
-                    <p>۳۲۰٬۰۰۰ تومان</p>
-                </article>
-
-            </div>
+            <div class="related-products-list" id="related-products-list"></div>
         </section>
-    </main>
+    </div>
+</main>
 
-    <footer>
-        <div class="footer-content">
-            <h2>BookShop</h2>
-            <p>فروشگاه آنلاین کتاب؛ جایی برای پیدا کردن کتاب بعدی شما.</p>
-        </div>
+<footer>
+    <div class="footer-content">
+        <h2>BookShop</h2>
+        <p>فروشگاه آنلاین کتاب؛ جایی برای پیدا کردن کتاب بعدی شما.</p>
+    </div>
 
-        <div class="footer-links">
-            <h3>دسترسی سریع</h3>
-            <ul>
-                <li><a href="index.html">صفحه اصلی</a></li>
-                <li><a href="products.html">محصولات</a></li>
-                <li><a href="cart.html">سبد خرید</a></li>
-                <li><a href="orders.html">سفارش‌های من</a></li>
-            </ul>
-        </div>
+    <div class="footer-links">
+        <h3>دسترسی سریع</h3>
+        <ul>
+            <li><a href="index.html">صفحه اصلی</a></li>
+            <li><a href="products.html">محصولات</a></li>
+            <li><a href="cart.html">سبد خرید</a></li>
+            <li><a href="orders.html">سفارش‌های من</a></li>
+        </ul>
+    </div>
 
-        <div class="footer-bottom">
-            <p>تمام حقوق این وب‌سایت محفوظ است.</p>
-            <a href="https://github.com/Pouriya86/web-shop-Pouriya86"
-               target="_blank"
-               rel="noopener noreferrer">
-                مشاهده پروژه در GitHub
-            </a>
-        </div>
-    </footer>
+    <div class="footer-bottom">
+        <p>تمام حقوق این وب‌سایت محفوظ است.</p>
+        <a
+            href="https://github.com/Pouriya86/web-shop-Pouriya86"
+            target="_blank"
+            rel="noopener noreferrer"
+        >مشاهده پروژه در GitHub</a>
+    </div>
+</footer>
 
-    <script src="js/menu.js"></script>
-
-    <script src="js/storage.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/product-details.js"></script>
 
 </body>
 </html>
